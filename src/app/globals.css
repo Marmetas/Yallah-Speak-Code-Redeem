@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F5F8F4;
+  --color-foreground: #1A1A1A;
+  --color-muted: #F0F3EE;
+  --color-muted-foreground: #666666;
+  --color-border: #E2E8E0;
+  --color-input: #E2E8E0;
+  --color-ring: #718C69;
+
+  --color-primary: #718C69;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #F0F3EE;
+  --color-secondary-foreground: #1A1A1A;
+
+  --color-destructive: #DC2626;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-accent: #F0F3EE;
+  --color-accent-foreground: #1A1A1A;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1A1A1A;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #1A1A1A;
+
+  --color-sidebar: #FFFFFF;
+  --color-sidebar-foreground: #666666;
+  --color-sidebar-active: #718C69;
+  --color-sidebar-hover: #F5F8F4;
+  --color-sidebar-border: #F0F3EE;
+
+  --color-success: #718C69;
+  --color-success-light: rgba(113, 140, 105, 0.1);
+  --color-warning: #F59E0B;
+  --color-warning-light: rgba(245, 158, 11, 0.07);
+
+  --color-brand: #718C69;
+  --color-brand-light: #9DB893;
+  --color-brand-hover: #5F7A59;
+  --color-brand-subtle: rgba(113, 140, 105, 0.08);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  --font-sans: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@utility animate-fade-in {
+  animation: fade-in 200ms ease-out;
+}

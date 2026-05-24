@@ -1,0 +1,84 @@
+{
+  "common": {
+    "appName": "Yallah Speak Codes",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "create": "Create",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "active": "Active",
+    "inactive": "Inactive",
+    "expired": "Expired",
+    "exhausted": "Exhausted",
+    "days": "days",
+    "noData": "No data yet"
+  },
+  "nav": {
+    "codes": "Codes",
+    "redemptions": "Redemptions",
+    "stats": "Statistics"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to manage promo codes",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign In",
+    "error": "Invalid email or password",
+    "unauthorized": "Access denied. Only admin accounts are allowed."
+  },
+  "codes": {
+    "title": "Promo Codes",
+    "subtitle": "Create and manage promo codes for influencers",
+    "createCode": "Create Code",
+    "table": {
+      "code": "Code",
+      "influencer": "Influencer",
+      "duration": "Duration",
+      "createdBy": "Created by",
+      "createdAt": "Created",
+      "status": "Status",
+      "uses": "Uses"
+    },
+    "dialog": {
+      "title": "Create Promo Code",
+      "subtitle": "A code in YALLAH-XXXX format will be generated automatically",
+      "influencer": "Influencer Name",
+      "influencerPlaceholder": "e.g. @username",
+      "duration": "Duration",
+      "maxUses": "Max Uses",
+      "expiresAt": "Expires at (optional)",
+      "creating": "Creating..."
+    },
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "codeCopied": "Code copied to clipboard",
+    "codeCreated": "Promo code created successfully",
+    "statusUpdated": "Status updated",
+    "empty": "No promo codes yet. Create your first one!"
+  },
+  "redemptions": {
+    "title": "Redemptions",
+    "subtitle": "Track who redeemed which code",
+    "table": {
+      "code": "Code",
+      "influencer": "Influencer",
+      "user": "User",
+      "redeemedAt": "Redeemed",
+      "duration": "Duration"
+    },
+    "empty": "No redemptions yet"
+  },
+  "stats": {
+    "title": "Statistics",
+    "subtitle": "Overview of your promo code activity",
+    "totalCodes": "Total Codes",
+    "totalRedemptions": "Total Redemptions",
+    "activeCodes": "Active Codes",
+    "expiredCodes": "Expired Codes",
+    "recentActivity": "Recent Activity",
+    "redeemed": "redeemed",
+    "noActivity": "No recent activity"
+  }
+}
