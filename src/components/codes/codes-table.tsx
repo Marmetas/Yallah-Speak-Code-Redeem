@@ -124,7 +124,16 @@ export function CodesTable() {
                   )}
                 </button>
               </TableCell>
-              <TableCell className="font-medium">{code.influencer_name}</TableCell>
+              <TableCell className="font-medium">
+                <a
+                  href={`https://www.instagram.com/${code.influencer_name}/`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  @{code.influencer_name}
+                </a>
+              </TableCell>
               <TableCell>
                 {code.duration_days} {tCommon("days")}
               </TableCell>

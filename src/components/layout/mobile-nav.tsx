@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { TicketPercent, ArrowLeftRight, BarChart3, LogOut } from "lucide-react";
+import { TicketPercent, ArrowLeftRight, BarChart3, Settings, LogOut } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { createClient } from "@/lib/supabase/client";
 
@@ -11,6 +11,7 @@ const navItems = [
   { href: "/codes", icon: TicketPercent, labelKey: "codes" as const },
   { href: "/redemptions", icon: ArrowLeftRight, labelKey: "redemptions" as const },
   { href: "/stats", icon: BarChart3, labelKey: "stats" as const },
+  { href: "/settings", icon: Settings, labelKey: "settings" as const },
 ];
 
 export function MobileNav() {

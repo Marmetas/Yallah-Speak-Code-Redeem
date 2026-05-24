@@ -31,16 +31,27 @@ export function CreateCodeDialog({ onCreated }: { onCreated: () => void }) {
   const tCommon = useTranslations("common");
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [influencer, setInfluencer] = useState("");
+  const [instagramUrl, setInstagramUrl] = useState("");
   const [duration, setDuration] = useState("30");
   const [maxUses, setMaxUses] = useState("1");
+
+  function extractUsername(url: string): string | null {
+    const match = url.match(
+      /(?:https?:\/\/)?(?:www\.)?instagram\.com\/([a-zA-Z0-9_.]+)\/?/
+    );
+    return match ? match[1] : null;
+  }
+
+  const username = extractUsername(instagramUrl);
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (!username) return;
     setLoading(true);
 
     try {
       await createCode({
-        influencer_name: influencer,
+        influencer_name: username,
         duration_days: parseInt(duration),
         max_uses: parseInt(maxUses),
         expires_at: null,
@@ -58,7 +69,7 @@ export function CreateCodeDialog({ onCreated }: { onCreated: () => void }) {
   }
 
   function resetForm() {
-    setInfluencer("");
+    setInstagramUrl("");
     setDuration("30");
     setMaxUses("1");
   }
@@ -78,14 +89,23 @@ export function CreateCodeDialog({ onCreated }: { onCreated: () => void }) {
         </DialogHeader>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-2">
-            <Label htmlFor="influencer">{t("dialog.influencer")}</Label>
+            <Label htmlFor="instagramUrl">{t("dialog.instagramLink")}</Label>
             <Input
-              id="influencer"
-              value={influencer}
-              onChange={(e) => setInfluencer(e.target.value)}
-              placeholder={t("dialog.influencerPlaceholder")}
+              id="instagramUrl"
+              value={instagramUrl}
+              onChange={(e) => setInstagramUrl(e.target.value)}
+              placeholder="https://www.instagram.com/username/"
               required
             />
+            {instagramUrl && (
+              <p className="text-sm text-muted-foreground">
+                {username ? (
+                  <>Influencer: <span className="font-medium text-foreground">@{username}</span></>
+                ) : (
+                  <span className="text-destructive">{t("dialog.invalidLink")}</span>
+                )}
+              </p>
+            )}
           </div>
 
           <div className="grid grid-cols-2 gap-4">
@@ -130,7 +150,7 @@ export function CreateCodeDialog({ onCreated }: { onCreated: () => void }) {
             <Button
               type="submit"
               className="bg-primary hover:bg-brand-hover"
-              disabled={loading || !influencer.trim()}
+              disabled={loading || !username}
             >
               {loading ? t("dialog.creating") : tCommon("create")}
             </Button>

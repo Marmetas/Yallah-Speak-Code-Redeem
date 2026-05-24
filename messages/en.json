@@ -14,10 +14,23 @@
     "days": "days",
     "noData": "No data yet"
   },
+  "status": {
+    "created": "Created",
+    "createdInfo": "Code was created but not yet redeemed",
+    "redeemed": "Redeemed",
+    "redeemedInfo": "Code has been redeemed at least once",
+    "exhausted": "Exhausted",
+    "exhaustedInfo": "All available uses have been consumed",
+    "expired": "Expired",
+    "expiredInfo": "The expiration date has passed",
+    "inactive": "Inactive",
+    "inactiveInfo": "Code was manually deactivated"
+  },
   "nav": {
     "codes": "Codes",
     "redemptions": "Redemptions",
-    "stats": "Statistics"
+    "stats": "Statistics",
+    "settings": "Settings"
   },
   "login": {
     "title": "Welcome back",
@@ -45,6 +58,8 @@
       "title": "Create Promo Code",
       "subtitle": "A code in YALLAH-XXXX format will be generated automatically",
       "influencer": "Influencer Name",
+      "instagramLink": "Instagram Link",
+      "invalidLink": "Invalid Instagram link",
       "influencerPlaceholder": "e.g. @username",
       "duration": "Duration",
       "maxUses": "Max Uses",
@@ -69,6 +84,21 @@
       "duration": "Duration"
     },
     "empty": "No redemptions yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account settings",
+    "passwordSection": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "changePassword": "Change Password",
+    "changing": "Changing...",
+    "passwordChanged": "Password changed successfully",
+    "passwordError": "Failed to change password",
+    "currentPasswordInvalid": "Current password is incorrect",
+    "passwordMismatch": "New passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters"
   },
   "stats": {
     "title": "Statistics",

@@ -14,10 +14,23 @@
     "days": "Tage",
     "noData": "Noch keine Daten"
   },
+  "status": {
+    "created": "Erstellt",
+    "createdInfo": "Code wurde erstellt, aber noch nicht eingeloest",
+    "redeemed": "Eingeloest",
+    "redeemedInfo": "Code wurde mindestens einmal eingeloest",
+    "exhausted": "Aufgebraucht",
+    "exhaustedInfo": "Alle Nutzungen wurden aufgebraucht",
+    "expired": "Abgelaufen",
+    "expiredInfo": "Das Ablaufdatum wurde ueberschritten",
+    "inactive": "Inaktiv",
+    "inactiveInfo": "Code wurde manuell deaktiviert"
+  },
   "nav": {
     "codes": "Codes",
     "redemptions": "Einloesungen",
-    "stats": "Statistiken"
+    "stats": "Statistiken",
+    "settings": "Einstellungen"
   },
   "login": {
     "title": "Willkommen zurueck",
@@ -45,6 +58,8 @@
       "title": "Promo-Code erstellen",
       "subtitle": "Ein Code im Format YALLAH-XXXX wird automatisch generiert",
       "influencer": "Influencer-Name",
+      "instagramLink": "Instagram-Link",
+      "invalidLink": "Ungueltiger Instagram-Link",
       "influencerPlaceholder": "z.B. @username",
       "duration": "Dauer",
       "maxUses": "Max. Nutzungen",
@@ -69,6 +84,21 @@
       "duration": "Dauer"
     },
     "empty": "Noch keine Einloesungen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Verwalte deine Kontoeinstellungen",
+    "passwordSection": "Passwort aendern",
+    "currentPassword": "Aktuelles Passwort",
+    "newPassword": "Neues Passwort",
+    "confirmPassword": "Passwort bestaetigen",
+    "changePassword": "Passwort aendern",
+    "changing": "Aendre...",
+    "passwordChanged": "Passwort erfolgreich geaendert",
+    "passwordError": "Fehler beim Aendern des Passworts",
+    "currentPasswordInvalid": "Aktuelles Passwort ist falsch",
+    "passwordMismatch": "Neue Passwoerter stimmen nicht ueberein",
+    "passwordTooShort": "Passwort muss mindestens 8 Zeichen lang sein"
   },
   "stats": {
     "title": "Statistiken",
